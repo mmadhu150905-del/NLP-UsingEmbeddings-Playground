@@ -1,0 +1,8 @@
+the cat sits on the mat
+the dog plays in the garden
+a kitten is a young cat
+a puppy is a young dog
+machine learning helps computers learn patterns
+deep learning uses neural networks
+natural language processing works with text
+word embeddings represent words as vectors
